@@ -1354,3 +1354,12 @@ body.about > footer {
         left: clamp(-42px, -2.8vw, -12px);
     }
 }
+
+/* Forside: udton kun portrættets nederste venstre billedkant. */
+.home .hero-portrait {
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 12%),
+                        linear-gradient(to bottom, #000 55%, transparent 78%);
+    mask-image: linear-gradient(to right, transparent 0%, #000 12%),
+                linear-gradient(to bottom, #000 55%, transparent 78%);
+    mask-composite: add;
+}
