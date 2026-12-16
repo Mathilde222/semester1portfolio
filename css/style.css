@@ -1298,49 +1298,59 @@ body.about > footer {
     }
 }
 
-/* Om mig: kompetencer og kontakt står side om side på tablet og desktop. */
+/* Om mig: behold de tre kolonner fra desktop-mockuppet. */
+.about .skills:before {
+    animation: none;
+}
+.about .skills:after {
+    content: "";
+    position: absolute;
+    top: -19px;
+    left: -12px;
+    width: 14px;
+    aspect-ratio: 1;
+    background: var(--wine);
+    clip-path: polygon(50% 0, 64% 36%, 100% 50%, 64% 64%, 50% 100%, 36% 64%, 0 50%, 36% 36%);
+    transform: rotate(20deg);
+}
 @media (min-width: 576px) {
     .about .about-lower {
-        flex-direction: row;
-        align-items: flex-start;
-        justify-content: space-between;
-        gap: 5%;
+        display: grid !important;
+        grid-template-columns: minmax(0, 65fr) minmax(0, 30fr);
+        column-gap: 5%;
+        align-items: start;
+        margin: clamp(70px, 10vw, 145px) 6% clamp(50px, 6vw, 86px) 10.9%;
     }
-    .about .skills {
-        flex: 0 1 62%;
+    .about .skills,
+    .about .contact {
         min-width: 0;
     }
     .about .skills ul {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-rows: repeat(3, auto);
+        grid-auto-flow: column;
+        font-size: clamp(10px, 1.25vw, 18px);
+        gap: clamp(5px, .7vw, 10px) 12px;
+        margin-bottom: 0;
     }
     .about .contact {
-        flex: 1 1 33%;
-        min-width: 0;
         padding-left: 0;
+        font-size: clamp(12px, 1.6vw, 23px);
         overflow-wrap: anywhere;
     }
     .about .about-lower h2 {
-        margin-bottom: 24px;
+        font-size: clamp(16px, 2.1vw, 30px);
+        margin-bottom: clamp(12px, 2vw, 29px);
     }
-}
-@media (min-width: 576px) and (max-width: 767px) {
-    .about .about-lower h2 {
-        font-size: clamp(16px, 2.8vw, 22px);
+    .about .skills:before {
+        width: clamp(77px, 12vw, 175px);
+        height: clamp(77px, 11.5vw, 165px);
+        top: clamp(-65px, -4vw, -24px);
+        left: clamp(-45px, -3vw, -15px);
     }
-    .about .skills ul {
-        font-size: clamp(10px, 1.8vw, 14px);
-    }
-    .about .contact {
-        font-size: clamp(12px, 2vw, 16px);
-    }
-}
-@media (min-width: 768px) {
-    .about .about-lower {
-        margin-left: 10.9%;
-        margin-right: 6%;
-    }
-    .about .about-lower h2 {
-        font-size: clamp(20px, 2.1vw, 30px);
-        margin-bottom: 30px;
+    .about .skills:after {
+        width: clamp(14px, 2vw, 29px);
+        top: clamp(-48px, -3.2vw, -19px);
+        left: clamp(-42px, -2.8vw, -12px);
     }
 }
