@@ -1364,13 +1364,20 @@ body.about > footer {
     z-index: 2;
 }
 
-/* Mobil: portrættets nederste kant skjules bag bannerets blå buer. */
+/* Mobil: match mockuppets forskudte buer og skjul portrættets kant bag dem. */
 @media (max-width: 767px) {
     .home .hero-portrait {
+        width: 34%;
+        right: 2%;
         bottom: -18vw;
-        right: 4%;
     }
     .home .banner {
         z-index: 1;
+    }
+    .home .banner-track {
+        transform: translateX(-9vw);
+    }
+    .home .banner img {
+        width: 29.5vw;
     }
 }
