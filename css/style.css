@@ -1275,3 +1275,25 @@ body.about > header,
 body.about > footer {
     flex-shrink: 0;
 }
+
+/* Om mig: hold hjørnefiguren fri af portrættets baggrund ved smalle vinduer. */
+.about .corner-wave {
+    max-width: 169px;
+}
+@media (min-width: 768px) {
+    .about .corner-wave {
+        max-width: 330px;
+    }
+}
+@media (min-width: 768px) and (max-width: 1199px) {
+    .about .corner-wave {
+        width: 17vw;
+        max-width: 205px;
+    }
+    .about .about-body {
+        align-items: flex-start;
+    }
+    .about .about-visual {
+        margin-top: 0;
+    }
+}
