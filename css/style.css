@@ -1241,3 +1241,22 @@ dialog h2 {
 .project-row:last-child .project-visual {
     margin-bottom: clamp(32px, 5vw, 72px);
 }
+
+/* Projektknapper: tegn pilen geometrisk i stedet for at bruge en fontglyf. */
+.pill.project-open {
+    position: relative;
+    font-size: 0;
+    padding: 0;
+}
+.pill.project-open::before {
+    content: "";
+    position: absolute;
+    width: 66%;
+    height: 40%;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    background: currentColor;
+    clip-path: polygon(0 43%, 88% 43%, 78% 8%, 81% 0, 100% 50%, 81% 100%, 78% 92%, 88% 57%, 0 57%);
+    pointer-events: none;
+}
