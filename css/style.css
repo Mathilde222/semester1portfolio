@@ -1363,3 +1363,14 @@ body.about > footer {
     pointer-events: none;
     z-index: 2;
 }
+
+/* Mobil: portrættets nederste kant skjules bag bannerets blå buer. */
+@media (max-width: 767px) {
+    .home .hero-portrait {
+        bottom: -18vw;
+        right: 4%;
+    }
+    .home .banner {
+        z-index: 1;
+    }
+}
