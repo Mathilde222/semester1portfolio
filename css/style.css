@@ -104,10 +104,12 @@ a:focus-visible, button:focus-visible {
     cursor: pointer
 }
 
-.pill:hover {
-    color: var(--cream);
-    opacity: .85;
-    text-decoration: none
+.pill:hover,
+.pill:focus-visible {
+    background: var(--cream);
+    color: var(--wine);
+    opacity: 1;
+    text-decoration: none;
 }
 
 .main-nav .pill {
@@ -390,8 +392,8 @@ a:focus-visible, button:focus-visible {
 
 .project-open {
     margin-top: 5px;
-    background: transparent;
-    color: var(--wine);
+    background: var(--wine);
+    color: var(--cream);
     justify-content: center;
     min-width: 58px;
     height: 18px;
@@ -399,9 +401,10 @@ a:focus-visible, button:focus-visible {
     line-height: 1
 }
 
-.project-open:hover {
-    background: var(--wine);
-    color: var(--cream)
+.project-open:hover,
+.project-open:focus-visible {
+    background: var(--cream);
+    color: var(--wine);
 }
 
 .project-row.reverse {
