@@ -306,7 +306,7 @@ a:focus-visible, button:focus-visible {
 }
 
 .project-list {
-    padding: 84px 5.4% 40px;
+    padding: 84px 5.4% 76px;
     display: flex;
     flex-direction: column;
     gap: 45px
@@ -361,7 +361,7 @@ a:focus-visible, button:focus-visible {
 .project-row:last-child .shape {
     top: 45%;
     border-radius: 50%;
-    height: 85%
+    height: 85%;
 }
 
 .project-row:last-child .spark {
@@ -910,7 +910,7 @@ dialog h2 {
     }
 
     .project-list {
-        padding: 63px 6% 80px;
+        padding: 63px 6% clamp(125px, 12vw, 173px);
         gap: 72px
     }
 
@@ -1221,4 +1221,23 @@ dialog h2 {
         animation: none !important;
         scroll-behavior: auto !important
     }
+}
+
+/* Hold pilene centreret uafhængigt af skrifttypens grundlinje. */
+.pill > span[aria-hidden="true"],
+.project-open,
+.card-arrow {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+}
+
+.pill > span[aria-hidden="true"] {
+    flex-shrink: 0;
+}
+
+/* Den sidste projektfigur skal have fri afstand til footeren. */
+.project-row:last-child .project-visual {
+    margin-bottom: clamp(32px, 5vw, 72px);
 }
