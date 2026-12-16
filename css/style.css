@@ -1260,3 +1260,18 @@ dialog h2 {
     clip-path: polygon(0 43%, 88% 43%, 78% 8%, 81% 0, 100% 50%, 81% 100%, 78% 92%, 88% 57%, 0 57%);
     pointer-events: none;
 }
+
+/* Om mig: footeren når bunden også på høje skærme. */
+body.about {
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+}
+body.about > main {
+    flex: 1 0 auto;
+}
+body.about > header,
+body.about > footer {
+    flex-shrink: 0;
+}
