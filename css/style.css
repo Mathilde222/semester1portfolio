@@ -185,7 +185,7 @@ a:focus-visible, button:focus-visible {
 .banner-track {
     width: max-content;
     height: 100%;
-    animation: banner-loop 24s linear infinite;
+    animation: none;
     transform: translateX(0)
 }
 
