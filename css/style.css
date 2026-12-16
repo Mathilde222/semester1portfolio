@@ -271,8 +271,7 @@ a:focus-visible, button:focus-visible {
 }
 
 .card-copy {
-    border: 1px solid var(--wine);
-    border-top: 0;
+    border: 0;
     border-radius: 0 0 9px 9px;
     padding: 4px 34px 7px 4.5%;
     position: relative;
@@ -1353,4 +1352,14 @@ body.about > footer {
         top: clamp(-48px, -3.2vw, -19px);
         left: clamp(-42px, -2.8vw, -12px);
     }
+}
+
+/* Projektkort: den originale, sammenhængende Figma-kontur. */
+.project-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url('../assets/card-outline.png') center / 100% 100% no-repeat;
+    pointer-events: none;
+    z-index: 2;
 }
