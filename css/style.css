@@ -327,11 +327,7 @@ a:focus-visible, button:focus-visible {
 
 .project-visual img {
     width: 100%;
-    aspect-ratio: 525/288;
-    object-fit: cover;
-    border: 1px solid var(--wine);
-    border-radius: 14px
-}
+    }
 
 .shape {
     display: block;
@@ -343,7 +339,7 @@ a:focus-visible, button:focus-visible {
     width: 45%;
     height: 95%;
     border-radius: 50% 50% 0 0;
-    animation: bob 5s ease-in-out infinite
+    animation: none;
 }
 
 .spark {
@@ -359,7 +355,7 @@ a:focus-visible, button:focus-visible {
     left: -5%;
     bottom: 20%;
     z-index: 1;
-    animation: bob 4s ease-in-out infinite
+    animation: none;
 }
 
 .project-row:last-child .shape {
@@ -469,8 +465,8 @@ a:focus-visible, button:focus-visible {
 
 .about-visual img {
     width: 100%;
-    border: 1px solid var(--wine);
-    border-radius: 15px
+
+
 }
 
 .about-visual .shape {
@@ -486,7 +482,7 @@ a:focus-visible, button:focus-visible {
     top: -16%;
     right: -18%;
     width: 19px;
-    animation: bob 4s ease-in-out infinite
+    animation: none;
 }
 
 .about-lower {
@@ -928,11 +924,6 @@ dialog h2 {
         padding: 32px 0 0 4.5%
     }
 
-    .project-visual img {
-        border: 2px solid var(--wine);
-        border-radius: 38px
-    }
-
     .project-description {
         font-size: 20px;
         max-width: 500px;
@@ -1001,11 +992,6 @@ dialog h2 {
     .about-visual {
         flex: 0 0 24%;
         margin-top: -55px
-    }
-
-    .about-visual img {
-        border-radius: 33px;
-        border: 2px solid var(--wine)
     }
 
     .about-visual .spark {
