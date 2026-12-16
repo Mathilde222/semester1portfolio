@@ -168,7 +168,7 @@ a:focus-visible, button:focus-visible {
 
 .hero-portrait {
     position: absolute;
-    right: 0;
+    right: 3%;
     bottom: -22px;
     width: 29%;
     height: auto;
@@ -844,7 +844,7 @@ dialog h2 {
 
     .hero-portrait {
         width: 21%;
-        right: 9%;
+        right: 12%;
         bottom: -123px
     }
 
@@ -1353,13 +1353,4 @@ body.about > footer {
         top: clamp(-48px, -3.2vw, -19px);
         left: clamp(-42px, -2.8vw, -12px);
     }
-}
-
-/* Forside: udton kun portrættets nederste venstre billedkant. */
-.home .hero-portrait {
-    -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 12%),
-                        linear-gradient(to bottom, #000 55%, transparent 78%);
-    mask-image: linear-gradient(to right, transparent 0%, #000 12%),
-                linear-gradient(to bottom, #000 55%, transparent 78%);
-    mask-composite: add;
 }
